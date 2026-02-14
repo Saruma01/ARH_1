@@ -1,0 +1,10 @@
+C:\Users\Admin\Documents\OOP1\ARH1\bin\Debug\ARH1.exe.config
+C:\Users\Admin\Documents\OOP1\ARH1\bin\Debug\ARH1.exe
+C:\Users\Admin\Documents\OOP1\ARH1\bin\Debug\ARH1.pdb
+C:\Users\Admin\Documents\OOP1\ARH1\obj\Debug\ARH1.csproj.AssemblyReference.cache
+C:\Users\Admin\Documents\OOP1\ARH1\obj\Debug\ARH1.Form1.resources
+C:\Users\Admin\Documents\OOP1\ARH1\obj\Debug\ARH1.Properties.Resources.resources
+C:\Users\Admin\Documents\OOP1\ARH1\obj\Debug\ARH1.csproj.GenerateResource.cache
+C:\Users\Admin\Documents\OOP1\ARH1\obj\Debug\ARH1.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\OOP1\ARH1\obj\Debug\ARH1.exe
+C:\Users\Admin\Documents\OOP1\ARH1\obj\Debug\ARH1.pdb
